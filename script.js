@@ -1,5 +1,5 @@
  
-    const API_KEY = 'fw_3ZSw7T7yeAxeDAKaVaosL8Fr'; // ← Replace for production
+    const API_KEY = 'your api key'; // ← Replace for production
     const FIREWORKS_URL = 'https://api.fireworks.ai/inference/v1/chat/completions';
     const MODEL_ID = 'accounts/fireworks/models/llama-v3p1-8b-instruct';
 
@@ -344,3 +344,4 @@ ${JSON.stringify(localProfile)}`
       };
       return base[code] || "A balanced, adaptable mix of traits across energy, information, decisions, and structure.";
     }
+
